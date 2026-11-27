@@ -1,0 +1,9 @@
+{
+  "id": "timeline-underlay",
+  "name": "Timeline Underlay",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Your notes are your timeline. Visualize dates and date ranges directly underneath your Markdown text.",
+  "author": "lochloch",
+  "isDesktopOnly": false
+}
